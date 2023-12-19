@@ -16,7 +16,7 @@ The spawn point's angle can be anywhere from -180 to 180. An angle of 0 degrees 
 * An angle of 90 would mean that the robot starts pointing at the triball underneath the red climb pole.
 * An angle of -90 means that the robot starts pointing at the red loading zone barrier.
 
-## Order of execution (or compilation)
+## Order of execution (and compilation)
 
 The order in which the AutonGUI adds commands goes as follows:
 
