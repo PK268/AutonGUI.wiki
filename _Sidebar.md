@@ -1,9 +1,9 @@
 # Steps
 
-## * Getting started
+## Getting started
 ###     [Setting a source file](https://github.com/PK268/AutonGUI/wiki/Define-source-file)
 ###     [Setting a destination file](https://github.com/PK268/AutonGUI/wiki/Define-destination-file)
-## * Usage
+## Usage
 ###     [Useful to know]()
 ###     [Setting spawn]()
 ###     [Creating nodes]()
