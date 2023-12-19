@@ -3,10 +3,9 @@
 > [!IMPORTANT]
 > **In order to use this app, your program must already be using [OKAPI](https://github.com/OkapiLib/OkapiLib) configured with [PROS](https://pros.cs.purdue.edu/). Please configure this correctly first, before doing anything with the AutonGUI.**
 
-> [!TIP]
-> **It is recommend that you make a backup of your main.cpp in a separate file or on GitHub before proceeding. This is just incase you mix up files later on, your main.cpp could be erased.**
+## 1. Create a copy of your main.cpp and put it wherever you like.
 
-## 1. Adding your [GUIMARKER] to your autonomous() function.
+## 2. Adding your [GUIMARKER] to your autonomous() function.
 
 In order for the AutonGUI to locate where to put the code that it generates, you need to put a line that says ```[GUIMARKER]``` inside of your autonomous() function in main.cpp.
 
@@ -31,7 +30,7 @@ In order for the AutonGUI to locate where to put the code that it generates, you
     }
 ```
 
-## 2. Add path to file under "Source file" in the AutonGUI
+## 3. Add path to file under "Source file" in the AutonGUI
 
 ![source](https://github.com/PK268/AutonGUI/assets/62524645/cc37a5cb-d313-420d-acb9-661ba3a84c09)
 
