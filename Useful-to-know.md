@@ -15,3 +15,12 @@ The spawn point's angle can be anywhere from -180 to 180. An angle of 0 degrees 
 ### Examples (Assuming the default spawn point of 300,100):
 * An angle of 90 would mean that the robot starts pointing at the triball underneath the red climb pole.
 * An angle of -90 means that the robot starts pointing at the red loading zone barrier.
+
+## Order of execution (or compilation)
+
+The order in which the AutonGUI adds commands goes as follows:
+
+1. Move to the next point in order
+2. (Not working) (If not zero) Rotate the amount of degrees defined in "Deg to Rotate"
+3. Set the intake's velocity to the amount defined in "Intake Velocity"
+4. (If not zero) Delay for the amount of milliseconds defined in "Delay After"
