@@ -1,4 +1,4 @@
-# Setting up your program
+# Defining your source file
 
 > [!IMPORTANT]
 > **In order to use this app, your program must already be using [OKAPI](https://github.com/OkapiLib/OkapiLib) configured with [PROS](https://pros.cs.purdue.edu/). Please configure this correctly first, before doing anything with the AutonGUI.**
