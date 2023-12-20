@@ -3,7 +3,7 @@
 ## Getting started
 ###     [Setting a source file](https://github.com/PK268/AutonGUI/wiki/Define-source-file)
 ###     [Setting a destination file](https://github.com/PK268/AutonGUI/wiki/Define-destination-file)
-###     [Setting codegen options]();
+###     [Setting codegen options]()
 ## Usage
 ###     [Useful to know]()
 ###     [Setting spawn]()
